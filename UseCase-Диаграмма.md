@@ -1,1 +1,1 @@
-//TODO: удалите это и залейте сюда фотокарточку
+![UseCase RIP](https://i.ibb.co/PF7xNkF/Use-Case-drawio.png)
