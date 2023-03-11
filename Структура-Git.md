@@ -1,1 +1,1 @@
-![RIP](https://i.ibb.co/QPN028c/Untitled-Diagram-drawio.png)
+![RIP](https://raw.githubusercontent.com/tunderof/potato/main/docs/gitStruct.png)
