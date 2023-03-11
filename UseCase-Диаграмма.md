@@ -1,1 +1,1 @@
-![UseCase RIP](https://i.ibb.co/PF7xNkF/Use-Case-drawio.png)
+![UseCase RIP](https://raw.githubusercontent.com/tunderof/potato/main/docs/UseCase.drawio.png)
