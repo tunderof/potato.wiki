@@ -9,4 +9,4 @@
 
 [UseCase Диаграмма](https://github.com/tunderof/potato/wiki/UseCase-%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0)
 
-[gitStruct](https://github.com/tunderof/potato/blob/main/docs/gitStruct.png)
+[GitStruct](https://github.com/tunderof/potato/blob/main/docs/gitStruct.png)
