@@ -14,4 +14,4 @@
 
 ## [Структура Git](https://github.com/tunderof/potato/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-Git)
 
-## [Диаграмма клиентов](https://github.com/tunderof/potato/wiki/68747470733a2f2f692e696d6775722e636f6d2f6332576d634f762e706e67.png)
+## [Диаграмма клиентов]
