@@ -15,3 +15,5 @@
 ## [Структура Git](https://github.com/tunderof/potato/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-Git)
 
 ## [Диаграмма клиента](https://github.com/tunderof/potato/wiki/Диаграмма-клиента)
+
+## [Спецификация требований](https://docs.google.com/document/d/176Wjet0mEHQJ98sreQhWgEch3i2wOWoFvvITS1SxeDo/edit?usp=sharing)
